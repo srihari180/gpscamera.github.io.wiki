@@ -1,4 +1,3 @@
-Welcome to the gpscamera.github.io wiki!
 Privacy Policy for GPS CameraLast Updated: November 28, 2025
 
 Srihari ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how your personal information is collected, used, and disclosed by the GPS Camera application (the "App").
